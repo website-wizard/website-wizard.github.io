@@ -16,8 +16,7 @@
 
   <style>
     /* ============================================
-       1. TOKENS — all colors, fonts, spacing in one place.
-       Change these and the whole site updates.
+       1. TOKENS — all colors, fonts, spacing
        ============================================ */
     :root {
       --bg: #faf9f6;
@@ -91,8 +90,7 @@
     a { color: inherit; text-decoration: none; }
 
     /* ============================================
-       3. NAV — sits at the top of the hero, in normal
-       document flow (not floated or absolutely positioned).
+       3. NAV
        ============================================ */
     .hero-nav {
       display: flex;
@@ -114,10 +112,7 @@
     nav a:hover { color: var(--ink); }
 
     /* ============================================
-       4. HERO — full-width banner photo.
-       One image stretches across the entire section; the nav
-       and headline sit on top of it, contained inside the same
-       fixed-size box. Nothing bleeds or escapes this section.
+       4. HERO full-width banner photo.
        ============================================ */
     .hero {
       position: relative;
@@ -358,11 +353,7 @@
 
   <main>
     <!-- ============================================
-         HERO — one photo stretches across the full width
-         of the section. Nav sits at the top of it, headline
-         sits near the bottom — both layered on top using
-         z-index (see .hero-content in the CSS).
-         Swap the placeholder image for your own photo or a project shot.
+         HERO
          ============================================ -->
     <section class="hero">
       <img
@@ -407,7 +398,7 @@
     </section>
 
     <!-- ============================================
-         WORK — sample projects (swap in real ones as you build them)
+         WORK
          ============================================ -->
     <section id="work">
       <div class="wrap">
@@ -433,8 +424,7 @@
     </section>
 
     <!-- ============================================
-         SLIDESHOW — click through a few screenshots.
-         Swap the three image URLs below for real project photos later.
+         SLIDESHOW 
          ============================================ -->
     <section id="gallery">
       <div class="wrap">
@@ -491,7 +481,7 @@
       <div class="wrap">
         <h2>Let's build yours</h2>
         <p>Tell me about your business and I'll put together a free mockup.</p>
-        <a class="button" href="mailto:you@example.com">Email me</a>
+        <a class="button" href="mailto:websitewizardMO@gmail.com">Email me</a>
       </div>
     </section>
   </main>
@@ -506,7 +496,6 @@
   <script>
     // ============================================
     // A tiny bit of JS: auto-fill the current year
-    // so you never have to update the footer by hand.
     // ============================================
     document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -533,10 +522,8 @@
     });
     const dots = Array.from(dotsContainer.children);
 
-    // Moves the track and updates which dot is highlighted
     function update() {
-      // Shifting the track left by (index * 100%) reveals the next slide.
-      // This is the same trick as a horizontal filmstrip you slide past a window.
+
       track.style.transform = `translateX(-${currentIndex * 100}%)`;
 
       dots.forEach((dot, i) => {
@@ -550,13 +537,13 @@
     }
 
     nextBtn.addEventListener("click", () => {
-      // The % (modulo) wraps back to 0 after the last slide, so it loops forever
+
       currentIndex = (currentIndex + 1) % slides.length;
       update();
     });
 
     prevBtn.addEventListener("click", () => {
-      // Adding slides.length before the modulo avoids a negative index at slide 0
+
       currentIndex = (currentIndex - 1 + slides.length) % slides.length;
       update();
     });
