@@ -19,7 +19,7 @@
        1. TOKENS — all colors, fonts, spacing
        ============================================ */
     :root {
-      --bg: #B29FBC;
+      --bg: #F3F0F5;
       --ink: #1c1d1a;
       --ink-soft: #55564f;
       --accent: #8A6D99;
@@ -48,30 +48,13 @@
       font-size: 1rem;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      position: relative; /* needed so the ::before below positions correctly */
+      position: relative; /* needed so the :: below positions correctly */
     }
 
     /* ============================================
        2b. BACKGROUND IMAGE — blurred, behind everything.
        Swap the image URL for your own later.
        ============================================ */
-    body::before {
-      content: ""; /* pseudo-elements need this, even if empty */
-      position: fixed; /* stays put even if the page scrolls */
-      inset: -30px; /* extends 30px past every edge of the screen... */
-      background: url("https://picsum.photos/seed/townmain/1600/900") center/cover no-repeat;
-      filter: blur(14px); /* ...so the blurred edge is hidden off-screen */
-      z-index: -1; /* pushes it behind all your normal content */
-    }
-
-    /* A soft, semi-transparent wash over the image so text stays readable */
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      background: rgba(250, 249, 246, 0.86); /* same as --bg, mostly opaque */
-      z-index: -1;
-    }
 
     /* A reusable centered container so every section lines up */
     .wrap {
