@@ -95,7 +95,7 @@ nav a:hover { color: var(--ink); }
   object-fit: cover; /* crops the photo to completely fill the box without distorting it */
   z-index: 0;
 }
-/* A dark gradient over the photo so white text stays readable no matter what's in the image */
+/* Keep hero text readable and fade the banner into the page background. */
 .hero-overlay {
   position: absolute;
   inset: 0;
@@ -103,7 +103,8 @@ nav a:hover { color: var(--ink); }
     180deg,
     rgba(0, 0, 0, 0.55) 0%,
     rgba(0, 0, 0, 0.15) 35%,
-    rgba(0, 0, 0, 0.65) 100%
+    rgba(0, 0, 0, 0.35) 60%,
+    var(--bg) 100%
   );
   z-index: 1;
 }
