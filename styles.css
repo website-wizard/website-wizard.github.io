@@ -314,3 +314,11 @@ footer .wrap {
 .page-nav [aria-current="page"] { color: var(--ink); }
 .page-title { font-size: clamp(2rem, 5vw, 2.9rem); margin-bottom: 1.25rem; }
 .page-intro { margin-bottom: 2rem; }
+
+/* Featured portfolio project */
+.card-featured { grid-column: 1 / -1; }
+.project-link { display: block; border-radius: 6px; }
+.project-preview { width: 100%; height: auto; border-radius: 6px; margin-bottom: 1rem; }
+.project-visit { display: inline-block; margin-top: 0.65rem; color: var(--ink); font-size: 0.92rem; text-decoration: underline; text-underline-offset: 0.2em; }
+.project-link:hover h3 { text-decoration: underline; text-underline-offset: 0.2em; }
+.project-link:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
