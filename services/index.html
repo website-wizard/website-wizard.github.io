@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services &amp; Pricing — Ty McBride</title>
+  <meta name="description" content="Web design services and pricing for local businesses, from starter sites to ongoing upkeep." />
+
+  <!-- Google Fonts: a serif for headlines, a sans-serif for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="wrap">
+    <div class="hero-nav page-nav">
+      <a class="mark" href="/">Ty McBride</a>
+      <nav aria-label="Main navigation">
+        <a href="/#work">Work</a>
+        <a href="/services/" aria-current="page">Services</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section aria-labelledby="services-heading">
+      <div class="wrap">
+        <h1 class="page-title" id="services-heading">What I offer</h1>
+        <p class="page-intro">Web design and ongoing care for local businesses.</p>
+        <ul class="services-list">
+          <li>
+            <div>
+              <h3>Starter site</h3>
+              <p>A one-page site with everything a small business needs to be found online.</p>
+            </div>
+            <span class="price">$300+</span>
+          </li>
+          <li>
+            <div>
+              <h3>Multi-page site</h3>
+              <p>Home, about, services, and contact for a business with more to show.</p>
+            </div>
+            <span class="price">$700+</span>
+          </li>
+          <li>
+            <div>
+              <h3>Monthly upkeep</h3>
+              <p>Hosting, small edits, and keeping things running smoothly.</p>
+            </div>
+            <span class="price">$25+/mo</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="contact" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <h2 id="contact-heading">Let's build yours</h2>
+        <p>Tell me about your business and I'll put together a free mockup.</p>
+        <a class="button" href="mailto:websitewizardMO@gmail.com">Email me</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a href="/">Ty McBride</a>
+      <span id="year"></span>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
