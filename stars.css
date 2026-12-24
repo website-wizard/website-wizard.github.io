@@ -1,0 +1,14 @@
+/* Shared sky on the homepage and services page. */
+.site-sky { position: fixed; inset: 0; z-index: 3; overflow: hidden; pointer-events: none; user-select: none; }
+.sky-star { position: absolute; left: var(--x); top: var(--y); color: #d8c3ff; animation: sky-drift var(--drift) ease-in-out infinite alternate; }
+.sky-star span { display: block; font-size: var(--size); line-height: 1; opacity: .25; animation: sky-twinkle var(--twinkle) ease-in-out infinite; animation-delay: var(--delay); text-shadow: 0 0 8px #b78aff66; }
+@keyframes sky-drift { from { transform: translate(-5px, 12px); } to { transform: translate(9px, -16px); } }
+@keyframes sky-twinkle { 0%,100% { opacity: .15; transform: scale(.7); } 50% { opacity: .85; transform: scale(1.15); } }
+.shooting-star { position: absolute; left: 7%; top: 12%; width: 110px; height: 2px; border-radius: 100%; opacity: 0; background: linear-gradient(90deg, transparent, #d3b5ff, #fff); box-shadow: 5px 0 8px #ceacff66; animation: shooting-star 19s linear infinite; }
+.shooting-star:nth-last-child(1) { left: 42%; top: 6%; animation-duration: 29s; animation-delay: -10s; }
+@keyframes shooting-star { 0%,82% { opacity: 0; transform: translate(0,0) rotate(27deg); } 83% { opacity: .9; } 91%,100% { opacity: 0; transform: translate(52vw,26vw) rotate(27deg); } }
+.site-motion-toggle { position: fixed; bottom: 16px; right: 18px; z-index: 10; padding: 9px 13px; border: 1px solid #bba0ff44; border-radius: 20px; background: #13101feb; color: #dfd1f5; font: 12px/1.4 "Inter",sans-serif; cursor: pointer; }
+.site-motion-toggle:focus-visible { outline: 2px solid #d4c3ff; outline-offset: 3px; }
+body[data-motion="paused"] .sky-star, body[data-motion="paused"] .sky-star span, body[data-motion="paused"] .shooting-star, body[data-motion="paused"] .hero-logo { animation-play-state: paused; }
+@media (max-width: 640px) { .sky-star:nth-child(3n) { display: none; } .site-motion-toggle { font-size: 11px; bottom: 10px; right: 10px; } }
+@media (prefers-reduced-motion: reduce) { .sky-star, .sky-star span, .hero-logo { animation: none !important; } .sky-star span { opacity: .3; } .shooting-star { display: none; } }

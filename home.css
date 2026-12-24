@@ -22,13 +22,12 @@ nav { display: flex; align-items: center; gap: 2rem; font-size: 0.83rem; }
 nav a { padding-block: 0.5rem; transition: color 180ms ease; }
 nav a:hover { color: var(--purple); }
 .hero { background: linear-gradient(180deg, transparent 65%, var(--bg) 100%), radial-gradient(ellipse at 12% 15%, #7e39db88, transparent 62%), linear-gradient(150deg, #50228b 0%, #25153f 55%, var(--bg) 100%); min-height: 790px; position: relative; isolation: isolate; display: grid; align-items: center; padding: 140px 0 115px; overflow: hidden; }
-.stars { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .hero-layout { display: grid; grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.56fr); gap: 2%; align-items: center; }
 .hero-copy { width: 100%; }
 /* Frame the supplied PNG's transparent padding without changing the image. */
-.hero-logo { position: relative; width: 100%; aspect-ratio: 1.35; animation: logo-float 6s ease-in-out infinite alternate; }
-.hero-logo img { position: absolute; width: 177%; max-width: none; height: auto; left: -35%; top: -51%; pointer-events: none; }
-@keyframes logo-float { from { transform: translateY(0); } to { transform: translateY(-14px); } }
+.hero-logo { justify-self: center; animation: logo-float 4s ease-in-out infinite alternate; }
+.hero-logo img { pointer-events: none; }
+@keyframes logo-float { from { transform: translateY(8px) rotate(-2deg); } to { transform: translateY(-16px) rotate(2deg); } }
 h1 { font-size: clamp(3rem, 5.4vw, 5rem); max-width: 12ch; }
 h1 em { display: block; color: #dfccff; }
 .lede { color: #e0d7eb; font-size: 1.02rem; margin-top: 1.5rem; max-width: 41ch; }
@@ -39,15 +38,6 @@ h1 em { display: block; color: #dfccff; }
 .button-quiet:hover { background: #ffffff12; }
 .pricing-note { display: inline-block; margin-top: 1.3rem; color: #c7bbd8; font-size: 0.73rem; }
 .pricing-note:hover { color: white; }
-.stars { z-index: -1; }
-.stars span { position: absolute; color: #dfccff; font-size: 1.8rem; animation: drift 8s ease-in-out infinite alternate; opacity: .6; }
-.stars span:nth-child(1) { left: 36%; top: 22%; }
-.stars span:nth-child(2) { left: 7%; top: 76%; font-size: 1.1rem; animation-delay: -3s; }
-.stars span:nth-child(3) { right: 6%; top: 27%; font-size: 1rem; animation-delay: -5s; }
-.stars span:nth-child(4) { left: 38%; bottom: 19%; font-size: 1.2rem; animation-delay: -1s; }
-@keyframes drift { from { transform: translateY(0) rotate(-8deg); opacity: .35; } to { transform: translateY(-14px) rotate(8deg); opacity: .8; } }
-.motion-toggle { position: absolute; bottom: 24px; right: 48px; font-size: .68rem; color: var(--muted); background: transparent; border: 0; padding: 8px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-body[data-motion="paused"] .stars span, body[data-motion="paused"] .hero-logo { animation-play-state: paused; }
 .section { padding: 85px 0; scroll-margin-top: 30px; }
 .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 2rem; margin-bottom: 2.5rem; }
 .section-star { font-size: 3.8rem; color: var(--purple); }
@@ -101,17 +91,13 @@ footer { padding-block: 1rem 2.5rem; display: flex; justify-content: space-betwe
   nav { gap: .85rem; font-size: .72rem; flex-wrap: wrap; justify-content: flex-end; }
   .hero { min-height: 780px; padding-top: 140px; padding-bottom: 75px; align-items: center; }
   .hero-layout { grid-template-columns: 1fr; gap: 36px; }
-  .hero-logo { width: min(240px, 80%); margin-inline: auto; }
+  .hero-logo { margin-inline: auto; }
   .hero-copy { width: 100%; }
   h1 { font-size: clamp(2.6rem, 10vw, 3.6rem); max-width: 13ch; }
   .lede { font-size: .94rem; }
   .eyebrow { font-size: .6rem; }
   .actions { gap: .65rem; }
   .button { padding: .85rem 1rem; font-size: .76rem; gap: .7rem; }
-  .motion-toggle { right: 15px; bottom: 16px; }
-  .stars span:nth-child(1) { left: 78%; top: 21%; }
-  .stars span:nth-child(2) { top: 30%; }
-  .stars span:nth-child(4) { display: none; }
   .section { padding-block: 50px; }
   .section-heading { margin-bottom: 1.6rem; }
   .section-star { font-size: 2.4rem; }
